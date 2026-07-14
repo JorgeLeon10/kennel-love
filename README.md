@@ -4,6 +4,10 @@ Kennel Love es un sitio web responsive dedicado al bienestar animal, el cuidado 
 
 El proyecto fue desarrollado como entrega final del curso de Desarrollo Web de Coderhouse.
 
+## Sitio publicado
+
+[Ver Kennel Love en Netlify](https://kennel-love-jorgeleon.netlify.app)
+
 ## Páginas
 
 - Inicio
@@ -35,6 +39,7 @@ El proyecto fue desarrollado como entrega final del curso de Desarrollo Web de C
 - Navegación entre cinco páginas.
 - Diseño inspirado en una identidad visual de bienestar animal.
 
+
 ## Estructura principal
 
 ```text
@@ -43,5 +48,11 @@ kennel-love/
 ├── img/
 ├── pages/
 ├── scss/
+├── .gitignore
 ├── index.html
 └── README.md
+```
+
+## Autor
+
+Proyecto desarrollado por Jorge Eduardo León Escobar.
