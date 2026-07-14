@@ -1,0 +1,188 @@
+@use "../base/variables" as *;
+
+.site-footer {
+    position: relative;
+    overflow: hidden;
+    padding: $spacing-xxl 0 $spacing-lg;
+    border-top: 0.25rem solid $color-turquoise;
+    background-color: $color-black-soft;
+    text-align: center;
+
+    &__top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: $spacing-lg;
+    }
+
+    &__brand {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        p {
+            margin-top: $spacing-xs;
+            color: $color-gray-light;
+        }
+    }
+
+    &__logo {
+        width: clamp(11rem, 20vw, 16rem);
+        max-height: 6rem;
+        object-fit: contain;
+    }
+
+    &__newsletter {
+        width: min(100%, 36rem);
+    }
+
+    &__title {
+        margin-bottom: $spacing-sm;
+        color: $color-white;
+        font-size: $font-size-large;
+    }
+
+    &__contact {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: $spacing-md;
+        max-width: 65rem;
+        margin: $spacing-xl auto;
+
+        a,
+        address {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: $spacing-sm;
+            min-height: 4rem;
+            padding: $spacing-sm;
+            border-right: 0.0625rem solid rgba($color-white, 0.25);
+            color: $color-gray-light;
+
+            @include smooth-transition;
+
+            &:last-child {
+                border-right: 0;
+            }
+        }
+
+        a:hover {
+            color: $color-orange;
+        }
+
+        i {
+            color: $color-white;
+            font-size: 1.6rem;
+        }
+    }
+
+    &__navigation {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: $spacing-md;
+        padding-top: $spacing-md;
+        border-top: 0.0625rem solid rgba($color-white, 0.12);
+
+        a {
+            color: $color-gray-light;
+            font-size: $font-size-small;
+
+            @include smooth-transition;
+
+            &:hover {
+                color: $color-orange;
+            }
+        }
+    }
+
+    &__social {
+        display: flex;
+        justify-content: center;
+        gap: $spacing-sm;
+        margin-top: $spacing-md;
+
+        a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border: 0.0625rem solid rgba($color-white, 0.3);
+            border-radius: 50%;
+            color: $color-white;
+
+            @include smooth-transition;
+
+            &:hover {
+                border-color: $color-orange;
+                background-color: $color-orange;
+                transform: translateY(-0.2rem);
+            }
+        }
+    }
+
+    &__copyright {
+        margin-top: $spacing-lg;
+        color: $color-gray;
+        font-size: 0.8rem;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        padding-top: $spacing-xl;
+
+        &__contact {
+            grid-template-columns: 1fr;
+            max-width: 25rem;
+
+            a,
+            address {
+                border-right: 0;
+                border-bottom: 0.0625rem solid rgba($color-white, 0.15);
+
+                &:last-child {
+                    border-bottom: 0;
+                }
+            }
+        }
+
+        &__navigation {
+            gap: $spacing-sm;
+        }
+    }
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: $spacing-sm;
+
+    input {
+        width: 100%;
+        min-height: 2.75rem;
+        padding: 0.7rem $spacing-sm;
+        border: 0.0625rem solid rgba($color-white, 0.25);
+        border-radius: 999px;
+        outline: none;
+        background-color: rgba($color-black, 0.75);
+        color: $color-white;
+
+        &::placeholder {
+            color: $color-gray;
+        }
+
+        &:focus {
+            border-color: $color-turquoise;
+            box-shadow: 0 0 0 0.2rem rgba($color-turquoise, 0.15);
+        }
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+        grid-template-columns: 1fr;
+
+        .button {
+            width: 100%;
+        }
+    }
+}

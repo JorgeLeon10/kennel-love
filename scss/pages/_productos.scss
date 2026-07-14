@@ -1,0 +1,410 @@
+@use "../base/variables" as *;
+
+// ==============================
+// CARRUSEL PRODUCTOS
+// ==============================
+
+.products-carousel {
+    overflow: hidden;
+    border-bottom: 0.25rem solid $color-turquoise;
+
+    .carousel-indicators {
+        z-index: 5;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+
+        button {
+            width: 0.9rem;
+            height: 0.9rem;
+            margin: 0;
+            border: 0.125rem solid $color-black;
+            border-radius: 50%;
+            background-color: $color-black;
+            opacity: 1;
+
+            @include smooth-transition;
+
+            &.active {
+                background-color: $color-turquoise;
+            }
+        }
+    }
+}
+
+.products-slide {
+    position: relative;
+    height: 37rem;
+
+    &__image {
+        width: 100%;
+        height: 37rem;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    &__overlay {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background:
+            linear-gradient(
+                90deg,
+                rgba($color-black, 0.76) 0%,
+                rgba($color-black, 0.38) 52%,
+                rgba($color-black, 0.12) 100%
+            );
+    }
+
+    &__container {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+    }
+
+    &__content {
+        width: min(100%, 35rem);
+        padding: $spacing-xl 0;
+    }
+
+    &__eyebrow {
+        margin-bottom: $spacing-xs;
+        color: $color-turquoise;
+        font-size: $font-size-small;
+        font-weight: 500;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        margin-bottom: $spacing-md;
+        color: $color-white;
+        font-size: clamp(2.8rem, 5vw, 4.7rem);
+
+        span {
+            color: $color-orange;
+        }
+    }
+
+    &__description {
+        margin-bottom: $spacing-lg;
+        color: $color-white;
+        font-size: $font-size-medium;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: $breakpoint-tablet) {
+    .products-slide {
+        height: 32rem;
+
+        &__image {
+            height: 32rem;
+            object-position: 58% center;
+        }
+
+        &__overlay {
+            background: rgba($color-black, 0.6);
+        }
+
+        &__container {
+            justify-content: center;
+            padding-right: $spacing-md;
+            padding-left: $spacing-md;
+            text-align: center;
+        }
+
+        &__content {
+            max-width: 36rem;
+        }
+
+        &__description {
+            font-size: $font-size-base;
+        }
+    }
+}
+
+
+// ==============================
+// SERVICIOS
+// ==============================
+
+.services {
+    background-color: $color-black;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 68rem;
+        margin: 0 auto;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        &__grid {
+            grid-template-columns: 1fr;
+            max-width: 30rem;
+        }
+    }
+}
+
+.service-card {
+    display: flex;
+    min-height: 28rem;
+    flex-direction: column;
+    padding: $spacing-lg;
+    background-color: $color-turquoise-dark;
+
+    @include smooth-transition;
+
+    &:nth-child(2) {
+        background-color: $color-turquoise;
+    }
+
+    &:nth-child(3) {
+        background-color: $color-turquoise-soft;
+    }
+
+    &:hover {
+        position: relative;
+        z-index: 1;
+        transform: translateY(-0.5rem);
+        box-shadow: $shadow-card;
+    }
+
+    &__heading {
+        margin-bottom: $spacing-md;
+        padding-bottom: $spacing-sm;
+        border-bottom: 0.0625rem solid rgba($color-white, 0.35);
+        text-align: center;
+
+        i {
+            display: block;
+            margin-bottom: $spacing-xs;
+            color: $color-white;
+            font-size: 3rem;
+        }
+    }
+
+    &__title {
+        color: $color-white;
+        font-family: $font-accent;
+        font-size: 2.7rem;
+        font-weight: 500;
+    }
+
+    &__list {
+        flex: 1;
+        margin-bottom: $spacing-lg;
+
+        li {
+            position: relative;
+            margin-bottom: 0.65rem;
+            padding-left: 1.3rem;
+            color: rgba($color-white, 0.88);
+            font-size: $font-size-small;
+
+            &::before {
+                position: absolute;
+                top: 0.42rem;
+                left: 0;
+                width: 0.45rem;
+                height: 0.45rem;
+                border-radius: 50%;
+                background-color: $color-orange;
+                content: "";
+            }
+        }
+    }
+
+    &__text {
+        flex: 1;
+        margin-bottom: $spacing-lg;
+        color: rgba($color-white, 0.88);
+        font-size: $font-size-small;
+        line-height: 1.8;
+    }
+
+    .button {
+        align-self: center;
+    }
+}
+
+
+// ==============================
+// CLIENTES
+// ==============================
+
+.client-testimonial {
+    padding: $spacing-xxl 0;
+    background-color: $color-black;
+
+    &__container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+        max-width: 75rem;
+        padding: 0;
+        overflow: hidden;
+        border: 0.3rem solid $color-turquoise-dark;
+    }
+
+    &__image-wrapper {
+        min-height: 26rem;
+        overflow: hidden;
+    }
+
+    &__image {
+        width: 100%;
+        height: 100%;
+        min-height: 26rem;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    &__quote {
+        position: relative;
+        display: flex;
+        min-height: 26rem;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: $spacing-xl;
+        overflow: hidden;
+        background-color: $color-turquoise-dark;
+        text-align: center;
+
+        i {
+            position: absolute;
+            top: 1rem;
+            left: 50%;
+            color: rgba($color-white, 0.25);
+            font-size: 3.5rem;
+            transform: translateX(-50%);
+        }
+
+        p {
+            position: relative;
+            z-index: 1;
+            max-width: 31rem;
+            color: $color-white;
+            font-family: $font-accent;
+            font-size: clamp(1.8rem, 2.8vw, 2.8rem);
+            line-height: 1.25;
+        }
+
+        footer {
+            position: relative;
+            z-index: 1;
+            margin-top: $spacing-md;
+            color: $color-orange;
+            font-size: $font-size-medium;
+            font-weight: 500;
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        padding: $spacing-xl $spacing-sm;
+
+        &__container {
+            grid-template-columns: 1fr;
+        }
+
+        &__image-wrapper,
+        &__image {
+            min-height: 21rem;
+        }
+
+        &__quote {
+            min-height: 20rem;
+            padding: $spacing-xl $spacing-md;
+
+            p {
+                font-size: clamp(1.8rem, 7vw, 2.5rem);
+            }
+        }
+    }
+}
+
+
+// ==============================
+// PACIENTES
+// ==============================
+
+.patients {
+    background-color: $color-black;
+
+    &__gallery {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: $spacing-sm;
+    }
+
+    @media (max-width: $breakpoint-desktop) {
+        &__gallery {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+        &__gallery {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+.patient-card {
+    position: relative;
+    height: 18rem;
+    overflow: hidden;
+    margin: 0;
+    border: 0.0625rem solid rgba($color-turquoise, 0.25);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        @include smooth-transition;
+    }
+
+    figcaption {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        padding: $spacing-sm;
+        background:
+            linear-gradient(
+                transparent,
+                rgba($color-black, 0.9)
+            );
+        color: $color-white;
+        font-size: $font-size-medium;
+        opacity: 0;
+        transform: translateY(1rem);
+
+        @include smooth-transition;
+    }
+
+    &:hover {
+        img {
+            transform: scale(1.07);
+        }
+
+        figcaption {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        height: 16rem;
+
+        figcaption {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}

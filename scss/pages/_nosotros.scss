@@ -1,0 +1,533 @@
+@use "../base/variables" as *;
+
+// ==============================
+// CARRUSEL NOSOTROS
+// ==============================
+
+// ==============================
+// CARRUSEL NOSOTROS
+// Mismo estilo del carrusel Home
+// ==============================
+
+.about-carousel {
+    overflow: hidden;
+    border-bottom: 0.25rem solid $color-turquoise;
+
+    .carousel-indicators {
+        z-index: 5;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+
+        button {
+            width: 0.9rem;
+            height: 0.9rem;
+            margin: 0;
+            border: 0.125rem solid $color-black;
+            border-radius: 50%;
+            background-color: $color-black;
+            opacity: 1;
+
+            @include smooth-transition;
+
+            &.active {
+                background-color: $color-turquoise;
+            }
+        }
+    }
+}
+
+.about-slide {
+    position: relative;
+    height: 37rem;
+
+    &__image {
+        width: 100%;
+        height: 37rem;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    &__overlay {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background:
+            linear-gradient(
+                90deg,
+                rgba($color-black, 0.15) 0%,
+                rgba($color-black, 0.35) 45%,
+                rgba($color-black, 0.82) 100%
+            );
+    }
+
+    &__container {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    &__content {
+        width: min(100%, 34rem);
+        padding: $spacing-xl 0;
+    }
+
+    &__eyebrow {
+        margin-bottom: $spacing-xs;
+        color: $color-turquoise;
+        font-size: $font-size-small;
+        font-weight: 500;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        margin-bottom: $spacing-md;
+        color: $color-white;
+        font-size: clamp(2.8rem, 5vw, 4.7rem);
+
+        span {
+            color: $color-orange;
+        }
+    }
+
+    &__description {
+        margin-bottom: $spacing-lg;
+        color: $color-white;
+        font-size: $font-size-medium;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: $breakpoint-tablet) {
+    .about-slide {
+        height: 32rem;
+
+        &__image {
+            height: 32rem;
+            object-position: 55% center;
+        }
+
+        &__overlay {
+            background: rgba($color-black, 0.58);
+        }
+
+        &__container {
+            justify-content: center;
+            padding-right: $spacing-md;
+            padding-left: $spacing-md;
+            text-align: center;
+        }
+
+        &__content {
+            max-width: 36rem;
+        }
+
+        &__description {
+            font-size: $font-size-base;
+        }
+    }
+}
+
+@media (max-width: $breakpoint-tablet) {
+    .about-slide {
+        height: 31rem;
+
+        &__image {
+            height: 31rem;
+            object-position: 58% center;
+        }
+
+        &__overlay {
+            background: rgba($color-black, 0.62);
+        }
+
+        &__container {
+            justify-content: center;
+            padding-right: $spacing-md;
+            padding-left: $spacing-md;
+            text-align: center;
+        }
+
+        &__content {
+            max-width: 36rem;
+        }
+
+        &__description {
+            font-size: $font-size-base;
+        }
+    }
+}
+
+
+// ==============================
+// CERTIFICACIONES
+// ==============================
+
+.certifications {
+    background-color: $color-black;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 68rem;
+        margin: 0 auto;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        &__grid {
+            grid-template-columns: 1fr;
+            max-width: 30rem;
+        }
+    }
+}
+
+.certification-card {
+    display: flex;
+    min-height: 19rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: $spacing-lg;
+    background-color: $color-turquoise-dark;
+    text-align: center;
+
+    @include smooth-transition;
+
+    &:nth-child(2) {
+        background-color: $color-turquoise;
+    }
+
+    &:nth-child(3) {
+        background-color: $color-turquoise-soft;
+    }
+
+    &:hover {
+        position: relative;
+        z-index: 1;
+        transform: translateY(-0.5rem);
+        box-shadow: $shadow-card;
+    }
+
+    &__icon {
+        margin-bottom: $spacing-sm;
+        color: $color-white;
+        font-size: 3.5rem;
+    }
+
+    &__title {
+        margin-bottom: $spacing-sm;
+        color: $color-white;
+        font-size: $font-size-large;
+    }
+
+    &__text {
+        color: rgba($color-white, 0.85);
+        font-size: $font-size-small;
+    }
+}
+
+
+// ==============================
+// BANNER DE RELACIONES
+// ==============================
+
+.relationship-banner {
+    position: relative;
+    min-height: 24rem;
+    overflow: hidden;
+    border-top: 0.25rem solid $color-turquoise;
+    border-bottom: 0.25rem solid $color-turquoise;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba($color-black, 0.08) 0%,
+            rgba($color-black, 0.2) 42%,
+            rgba($color-black, 0.74) 100%
+        ),
+        url("../img/nosotros/banner-relaciones.webp");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &__container {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        min-height: 24rem;
+    }
+
+    &__content {
+        width: min(100%, 38rem);
+        padding: $spacing-xl;
+        text-align: center;
+    }
+
+    &__text {
+        margin-bottom: $spacing-lg;
+        color: $color-white;
+        font-family: $font-accent;
+        font-size: clamp(2.5rem, 5vw, 4.2rem);
+        line-height: 1;
+        text-shadow: 0 0.25rem 1rem rgba($color-black, 0.8);
+
+        strong {
+            color: $color-orange;
+            font-family: inherit;
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        min-height: 22rem;
+        background-position: 35% center;
+
+        &::before {
+            position: absolute;
+            inset: 0;
+            background-color: rgba($color-black, 0.3);
+            content: "";
+        }
+
+        &__container {
+            position: relative;
+            z-index: 1;
+            justify-content: center;
+            min-height: 22rem;
+        }
+
+        &__content {
+            padding: $spacing-lg $spacing-md;
+        }
+    }
+}
+
+
+// ==============================
+// MISIÓN, VISIÓN Y OBJETIVOS
+// ==============================
+
+.about-us {
+    background-color: $color-black;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: $spacing-md;
+    }
+
+    @media (min-width: 769px) and (max-width: 991.98px) {
+        &__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .value-card:last-child {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: min(100%, 30rem);
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        &__grid {
+            grid-template-columns: 1fr;
+            max-width: 30rem;
+            margin: 0 auto;
+        }
+    }
+}
+
+.value-card {
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    border: 0.0625rem solid rgba($color-turquoise, 0.25);
+    background-color: $color-turquoise-dark;
+
+    @include smooth-transition;
+
+    &:hover {
+        transform: translateY(-0.5rem);
+        box-shadow: $shadow-card;
+
+        .value-card__image {
+            transform: scale(1.05);
+        }
+    }
+
+    &__image-wrapper {
+        height: 16rem;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+
+    &__image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+
+        @include smooth-transition;
+    }
+
+    &__content {
+        position: relative;
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: $spacing-md;
+    }
+
+    &__number {
+        position: absolute;
+        top: $spacing-sm;
+        right: $spacing-md;
+        color: rgba($color-white, 0.16);
+        font-size: 3rem;
+        font-weight: 600;
+    }
+
+    &__title {
+        position: relative;
+        z-index: 1;
+        margin-bottom: $spacing-sm;
+        padding-right: 4rem;
+        color: $color-white;
+        font-size: $font-size-large;
+    }
+
+    &__text {
+        flex: 1;
+        margin-bottom: $spacing-md;
+        color: rgba($color-white, 0.82);
+        font-size: $font-size-small;
+    }
+
+    .button {
+        align-self: flex-start;
+        margin-top: auto;
+    }
+}
+
+
+// ==============================
+// EVENTOS
+// ==============================
+
+.events {
+    padding: $spacing-xl 0 $spacing-xxl;
+    background-color: $color-black;
+
+    &__panel {
+        display: grid;
+        grid-template-columns: 0.8fr 1fr 1fr 0.5fr;
+        align-items: center;
+        gap: $spacing-lg;
+        padding: $spacing-xl;
+        background-color: $color-turquoise-dark;
+    }
+
+    &__illustration {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 10rem;
+        color: $color-white;
+
+        i:first-child {
+            font-size: 6rem;
+        }
+
+        i:last-child {
+            position: absolute;
+            right: 20%;
+            bottom: 5%;
+            color: $color-orange;
+            font-size: 2rem;
+        }
+    }
+
+    &__paws {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: $spacing-xs;
+
+        i {
+            color: $color-white;
+            font-size: 1.5rem;
+
+            &:nth-child(2) {
+                color: $color-orange;
+            }
+        }
+    }
+
+    @media (max-width: $breakpoint-desktop) {
+        &__panel {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        &__illustration,
+        &__paws {
+            display: none;
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        padding-bottom: $spacing-xl;
+
+        &__panel {
+            grid-template-columns: 1fr;
+            gap: 0;
+            padding: $spacing-lg;
+        }
+    }
+}
+
+.event-card {
+    padding-left: $spacing-lg;
+    border-left: 0.0625rem solid rgba($color-white, 0.5);
+
+    &__date {
+        color: $color-white;
+        font-family: $font-accent;
+        font-size: 2rem;
+
+        strong {
+            color: $color-orange;
+            font-family: inherit;
+            font-size: 3rem;
+        }
+    }
+
+    &__title {
+        margin-bottom: $spacing-xs;
+        color: $color-white;
+        font-size: $font-size-large;
+    }
+
+    &__text {
+        color: rgba($color-white, 0.8);
+        font-size: $font-size-small;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        padding: $spacing-md 0;
+        border-bottom: 0.0625rem solid rgba($color-white, 0.25);
+        border-left: 0;
+
+        &:first-of-type {
+            padding-top: 0;
+        }
+
+        &:last-of-type {
+            padding-bottom: 0;
+            border-bottom: 0;
+        }
+    }
+}

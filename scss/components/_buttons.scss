@@ -1,0 +1,55 @@
+@use "../base/variables" as *;
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.7rem 1.5rem;
+    border: 0.125rem solid transparent;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: $font-size-small;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    text-align: center;
+
+    @include smooth-transition;
+
+    &:hover {
+        transform: translateY(-0.2rem);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+
+    &:focus-visible {
+        outline: 0.2rem solid rgba($color-white, 0.85);
+        outline-offset: 0.2rem;
+    }
+
+    &--primary {
+        background-color: $color-turquoise;
+        color: $color-white;
+
+        &:hover {
+            background-color: $color-orange;
+            color: $color-white;
+            box-shadow: 0 0.75rem 1.5rem rgba($color-orange, 0.25);
+        }
+    }
+
+    &--small {
+        min-height: 2.25rem;
+        padding: 0.5rem 1rem;
+        background-color: $color-turquoise;
+        color: $color-white;
+        font-size: 0.75rem;
+
+        &:hover {
+            background-color: $color-orange;
+            color: $color-white;
+        }
+    }
+}

@@ -1,0 +1,353 @@
+@use "../base/variables" as *;
+
+// ==============================
+// HERO DE INICIO
+// ==============================
+
+@use "../base/variables" as *;
+
+// ==============================
+// CARRUSEL PRINCIPAL
+// ==============================
+
+.hero-carousel {
+    overflow: hidden;
+    border-bottom: 0.25rem solid $color-turquoise;
+
+    .carousel-indicators {
+        z-index: 5;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+
+        button {
+            width: 0.9rem;
+            height: 0.9rem;
+            margin: 0;
+            border: 0.125rem solid $color-black;
+            border-radius: 50%;
+            background-color: $color-black;
+            opacity: 1;
+
+            &.active {
+                background-color: $color-turquoise;
+            }
+        }
+    }
+}
+
+.hero-slide {
+    position: relative;
+    height: 37rem;
+
+    &__image {
+        width: 100%;
+        height: 37rem;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    &__overlay {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background:
+            linear-gradient(
+                90deg,
+                rgba($color-black, 0.15) 0%,
+                rgba($color-black, 0.35) 45%,
+                rgba($color-black, 0.82) 100%
+            );
+    }
+
+    &__container {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+}
+
+.hero__content {
+    width: min(100%, 34rem);
+    padding: $spacing-xl 0;
+}
+
+.hero__eyebrow {
+    margin-bottom: $spacing-xs;
+    color: $color-turquoise;
+    font-size: $font-size-small;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.hero__title {
+    margin-bottom: $spacing-md;
+    color: $color-white;
+    font-size: clamp(2.8rem, 5vw, 4.7rem);
+
+    span {
+        color: $color-orange;
+    }
+}
+
+.hero__description {
+    margin-bottom: $spacing-lg;
+    color: $color-white;
+    font-size: $font-size-medium;
+    line-height: 1.8;
+}
+
+@media (max-width: $breakpoint-tablet) {
+    .hero-slide {
+        height: 32rem;
+
+        &__image {
+            height: 32rem;
+            object-position: 38% center;
+        }
+
+        &__overlay {
+            background-color: rgba($color-black, 0.58);
+        }
+
+        &__container {
+            justify-content: center;
+            padding-right: $spacing-md;
+            padding-left: $spacing-md;
+            text-align: center;
+        }
+    }
+
+    .hero__content {
+        max-width: 36rem;
+    }
+
+    .hero__description {
+        font-size: $font-size-base;
+    }
+}
+
+
+// ==============================
+// SECCIÓN DE INFORMACIÓN
+// ==============================
+
+.information {
+    background-color: $color-black;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 68rem;
+        margin: 0 auto;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        &__grid {
+            grid-template-columns: 1fr;
+            max-width: 30rem;
+        }
+    }
+}
+
+
+// ==============================
+// BANNER CON HUSKY
+// ==============================
+
+// ==============================
+// BANNER CON HUSKY
+// ==============================
+
+.home-banner {
+    position: relative;
+    min-height: 25rem;
+    overflow: hidden;
+    border-top: 0.25rem solid $color-turquoise;
+    border-bottom: 0.25rem solid $color-turquoise;
+
+    background-image:
+        linear-gradient(
+            rgba($color-black, 0.18),
+            rgba($color-black, 0.18)
+        ),
+        linear-gradient(
+            90deg,
+            rgba($color-black, 0.05) 0%,
+            rgba($color-black, 0.18) 42%,
+            rgba($color-black, 0.78) 100%
+        ),
+        url("../img/home/banner-husky.webp");
+
+    background-position: center 22%;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &__container {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        min-height: 25rem;
+    }
+
+    &__content {
+        width: min(100%, 37rem);
+        padding: $spacing-xl;
+        text-align: center;
+    }
+
+    &__text {
+        margin-bottom: $spacing-lg;
+        color: $color-white;
+        font-family: $font-accent;
+        font-size: clamp(2.5rem, 5vw, 4.2rem);
+        line-height: 1;
+
+        strong {
+            color: $color-orange;
+            font-family: inherit;
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        min-height: 23rem;
+        background-position: 35% center;
+
+        &::before {
+            position: absolute;
+            inset: 0;
+            background-color: rgba($color-black, 0.35);
+            content: "";
+        }
+
+        &__container {
+            position: relative;
+            z-index: 1;
+            justify-content: center;
+            min-height: 23rem;
+        }
+
+        &__content {
+            padding: $spacing-lg $spacing-md;
+        }
+    }
+}
+
+
+// ==============================
+// ARTÍCULOS
+// ==============================
+
+.articles {
+    background-color: $color-black;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: $spacing-md;
+    }
+
+    // Tablet: dos arriba y la tercera centrada
+    @media (min-width: 769px) and (max-width: 991.98px) {
+        &__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .article-card:last-child {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: min(100%, 30rem);
+        }
+    }
+
+    // Móvil: una tarjeta por fila
+    @media (max-width: $breakpoint-tablet) {
+        &__grid {
+            grid-template-columns: 1fr;
+            max-width: 30rem;
+            margin: 0 auto;
+        }
+
+        .article-card:last-child {
+            grid-column: auto;
+            width: 100%;
+        }
+    }
+}
+
+
+// ==============================
+// FRASE DESTACADA
+// ==============================
+
+.quote-section {
+    padding: $spacing-xxl 0;
+    background-color: $color-black;
+
+    &__container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+        max-width: 75rem;
+        padding: 0;
+        overflow: hidden;
+        border: 0.3rem solid $color-turquoise-dark;
+    }
+
+    &__image {
+        height: 28rem;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+    }
+
+    &__quote {
+        display: flex;
+        height: 28rem;
+        min-height: 0;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: $spacing-xl;
+        background-color: $color-turquoise-dark;
+        text-align: center;
+
+        p {
+            color: $color-white;
+            font-family: $font-accent;
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            line-height: 1.15;
+        }
+
+        footer {
+            margin-top: $spacing-md;
+            color: $color-gray-light;
+        }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        padding: $spacing-xl $spacing-sm;
+
+        &__container {
+            grid-template-columns: 1fr;
+        }
+
+        &__image {
+            height: 20rem;
+        }
+
+        &__quote {
+            height: auto;
+            min-height: 18rem;
+        }
+    }
+}

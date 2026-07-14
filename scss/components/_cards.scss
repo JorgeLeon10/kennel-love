@@ -1,0 +1,128 @@
+@use "../base/variables" as *;
+
+%card-transition {
+    @include smooth-transition;
+}
+
+// ==============================
+// TARJETAS DE INFORMACIÓN
+// ==============================
+
+.info-card {
+    @extend %card-transition;
+
+    display: flex;
+    min-height: 19rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: $spacing-lg;
+    background-color: $color-turquoise-dark;
+    text-align: center;
+
+
+    &:nth-child(2) {
+        background-color: $color-turquoise;
+    }
+
+    &:nth-child(3) {
+        background-color: $color-turquoise-soft;
+    }
+
+    &:hover {
+        position: relative;
+        z-index: 1;
+        transform: translateY(-0.5rem);
+        box-shadow: $shadow-card;
+    }
+
+    &__icon {
+        margin-bottom: $spacing-sm;
+        color: $color-white;
+        font-size: 3.5rem;
+    }
+
+    &__title {
+        margin-bottom: $spacing-sm;
+        color: $color-white;
+        font-size: $font-size-large;
+    }
+
+    &__text {
+        margin-bottom: $spacing-md;
+        color: rgba($color-white, 0.85);
+        font-size: $font-size-small;
+    }
+
+    &__link {
+        color: $color-white;
+        font-size: $font-size-small;
+        font-weight: 500;
+
+        &:hover {
+            color: $color-orange;
+        }
+    }
+}
+
+
+// ==============================
+// TARJETAS DE ARTÍCULOS
+// ==============================
+
+.article-card {
+    @extend %card-transition;
+    
+    overflow: hidden;
+    border: 0.0625rem solid rgba($color-turquoise, 0.2);
+    background-color: $color-turquoise-dark;
+
+    &:hover {
+        transform: translateY(-0.5rem);
+        box-shadow: $shadow-card;
+
+        .article-card__image {
+            transform: scale(1.05);
+        }
+    }
+
+    &__image {
+        width: 100%;
+        height: 16rem;
+        object-fit: cover;
+        object-position: center;
+
+        @include smooth-transition;
+    }
+
+    &__content {
+        padding: $spacing-md;
+    }
+
+    &__category {
+        margin-bottom: $spacing-xs;
+        color: $color-orange;
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        margin-bottom: $spacing-sm;
+        color: $color-white;
+        font-size: $font-size-medium;
+    }
+
+    &__text {
+        margin-bottom: $spacing-md;
+        color: rgba($color-white, 0.8);
+        font-size: $font-size-small;
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+        &__image {
+            height: 13rem;
+        }
+    }
+}

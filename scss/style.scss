@@ -1,0 +1,19 @@
+// BASE
+@use "base/reset";
+@use "base/typography";
+
+// LAYOUT
+@use "layout/header";
+@use "layout/navigation";
+@use "layout/footer";
+
+// COMPONENTES
+@use "components/buttons";
+@use "components/cards";
+
+// PÁGINAS
+@use "pages/home";
+@use "pages/nosotros";
+@use "pages/productos";
+@use "pages/adopciones";
+@use "pages/contacto";

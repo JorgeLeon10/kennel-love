@@ -1,0 +1,86 @@
+@use "../base/variables" as *;
+
+.site-header {
+    .navbar-nav {
+        gap: $spacing-xs;
+    }
+
+    .nav-link {
+        position: relative;
+        padding: $spacing-xs $spacing-sm;
+        color: $color-white;
+        font-size: $font-size-base;
+        font-weight: 400;
+
+        @include smooth-transition;
+
+        &::after {
+            position: absolute;
+            right: $spacing-sm;
+            bottom: 0.2rem;
+            left: $spacing-sm;
+            height: 0.125rem;
+            border-radius: 999px;
+            background-color: $color-turquoise;
+            content: "";
+            transform: scaleX(0);
+            transform-origin: center;
+
+            @include smooth-transition;
+        }
+
+        &:hover,
+        &:focus-visible {
+            color: $color-turquoise;
+
+            &::after {
+                transform: scaleX(1);
+            }
+        }
+
+        &.active {
+            color: $color-orange;
+
+            &::after {
+                background-color: $color-orange;
+                transform: scaleX(1);
+            }
+        }
+    }
+
+    .navbar-toggler {
+        padding: 0.45rem 0.65rem;
+        border: 0.125rem solid $color-turquoise;
+        border-radius: $border-radius-small;
+        box-shadow: none;
+
+        &:focus {
+            box-shadow: 0 0 0 0.2rem rgba($color-turquoise, 0.25);
+        }
+    }
+
+    @media (max-width: 991.98px) {
+        .navbar-collapse {
+            margin-top: $spacing-sm;
+            padding: $spacing-md;
+            border: 0.0625rem solid rgba($color-turquoise, 0.25);
+            border-radius: $border-radius-medium;
+            background-color: $color-black-soft;
+        }
+
+        .navbar-nav {
+            align-items: stretch !important;
+            gap: 0.25rem;
+        }
+
+        .nav-link {
+            padding: 0.75rem $spacing-sm;
+            text-align: center;
+
+            &::after {
+                right: 35%;
+                left: 35%;
+            }
+        }
+    }
+}

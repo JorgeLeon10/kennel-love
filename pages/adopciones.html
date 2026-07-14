@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+    name="description"
+    content="Conoce las mascotas disponibles para adopción en Kennel Love y descubre cómo realizar un proceso de adopción responsable."
+>
+
+<meta
+    name="keywords"
+    content="adopción de mascotas, perros en adopción, gatos en adopción, adopción responsable, Kennel Love"
+>
+
+<title>Adopciones | Kennel Love</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    >
+
+    <!-- CSS compilado desde SASS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="site-header">
+        <nav
+            class="navbar navbar-expand-lg navbar-dark"
+            aria-label="Navegación principal"
+        >
+            <div class="container">
+
+                <a class="navbar-brand" href="../index.html">
+                    <img
+                        src="../img/logo/logo-kennel-love.webp"
+                        alt="Kennel Love, amor animal"
+                        class="site-header__logo"
+                    >
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Abrir menú de navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div
+                    class="collapse navbar-collapse justify-content-end"
+                    id="mainNavbar"
+                >
+                    <ul class="navbar-nav align-items-lg-center">
+
+    <li class="nav-item">
+        <a class="nav-link" href="../index.html">
+            Home
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./nosotros.html">
+            Nosotros
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./productos.html">
+            Productos
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a
+            class="nav-link active"
+            aria-current="page"
+            href="./adopciones.html"
+        >
+            Adopciones
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./contacto.html">
+            Contáctenos
+        </a>
+    </li>
+
+</ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+    <!-- Carrusel principal de Adopciones -->
+    <section
+        id="adoptionsCarousel"
+        class="carousel slide adoptions-carousel"
+        data-bs-ride="carousel"
+        data-bs-interval="5000"
+        data-bs-pause="hover"
+        aria-label="Adopciones responsables en Kennel Love"
+    >
+        <div class="carousel-indicators">
+
+            <button
+                type="button"
+                data-bs-target="#adoptionsCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Mostrar diapositiva 1"
+            ></button>
+
+            <button
+                type="button"
+                data-bs-target="#adoptionsCarousel"
+                data-bs-slide-to="1"
+                aria-label="Mostrar diapositiva 2"
+            ></button>
+
+            <button
+                type="button"
+                data-bs-target="#adoptionsCarousel"
+                data-bs-slide-to="2"
+                aria-label="Mostrar diapositiva 3"
+            ></button>
+
+        </div>
+
+
+        <div class="carousel-inner">
+
+            <!-- Diapositiva 1 -->
+            <article class="carousel-item active adoptions-slide">
+
+                <img
+                    src="../img/adopciones/hero-adopciones.webp"
+                    class="adoptions-slide__image"
+                    alt="Perro esperando encontrar una familia"
+                    fetchpriority="high"
+                >
+
+                <div
+                    class="adoptions-slide__overlay"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="container adoptions-slide__container">
+                    <div class="adoptions-slide__content">
+
+                        <p class="adoptions-slide__eyebrow">
+                            Adopción responsable
+                        </p>
+
+                        <h1 class="adoptions-slide__title">
+                            Encuentra a tu mejor <span>amigo</span>
+                        </h1>
+
+                        <p class="adoptions-slide__description">
+                            Conoce animales llenos de amor que esperan una
+                            oportunidad para formar parte de una familia.
+                        </p>
+
+                        <a
+                            href="#mascotas"
+                            class="button button--primary"
+                        >
+                            Ver mascotas
+                        </a>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- Diapositiva 2 -->
+            <article class="carousel-item adoptions-slide">
+
+                <img
+                    src="../img/adopciones/hero-adopciones-2.webp"
+                    class="adoptions-slide__image"
+                    alt="Gato descansando en un hogar"
+                    loading="lazy"
+                >
+
+                <div
+                    class="adoptions-slide__overlay"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="container adoptions-slide__container">
+                    <div class="adoptions-slide__content">
+
+                        <p class="adoptions-slide__eyebrow">
+                            Una nueva oportunidad
+                        </p>
+
+                        <h2 class="adoptions-slide__title">
+                            Adoptar cambia <span>dos vidas</span>
+                        </h2>
+
+                        <p class="adoptions-slide__description">
+                            Cuando adoptas, una mascota encuentra un hogar y
+                            tú recibes compañía, confianza y amor incondicional.
+                        </p>
+
+                        <a
+                            href="#proceso"
+                            class="button button--primary"
+                        >
+                            Conocer el proceso
+                        </a>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- Diapositiva 3 -->
+            <article class="carousel-item adoptions-slide">
+
+                <img
+                    src="../img/adopciones/hero-adopciones-3.webp"
+                    class="adoptions-slide__image"
+                    alt="Familia compartiendo con una mascota adoptada"
+                    loading="lazy"
+                >
+
+                <div
+                    class="adoptions-slide__overlay"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="container adoptions-slide__container">
+                    <div class="adoptions-slide__content">
+
+                        <p class="adoptions-slide__eyebrow">
+                            Acompañamiento
+                        </p>
+
+                        <h2 class="adoptions-slide__title">
+                            Estamos contigo en cada <span>paso</span>
+                        </h2>
+
+                        <p class="adoptions-slide__description">
+                            Te orientamos para encontrar una mascota compatible
+                            con tu hogar, rutina y posibilidades de cuidado.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--primary"
+                        >
+                            Contáctanos
+                        </a>
+
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- Introducción -->
+    <section class="adoption-intro section">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-heading__eyebrow">
+                    Amor que transforma
+                </p>
+
+                <h2 class="section-heading__title">
+                    ¿Por qué adoptar?
+                </h2>
+
+                <div class="section-heading__line"></div>
+
+            </div>
+
+
+            <div class="adoption-intro__grid">
+
+                <article class="adoption-benefit">
+
+                    <div
+                        class="adoption-benefit__icon"
+                        aria-hidden="true"
+                    >
+                        <i class="bi bi-house-heart"></i>
+                    </div>
+
+                    <h3 class="adoption-benefit__title">
+                        Brindas un hogar
+                    </h3>
+
+                    <p class="adoption-benefit__text">
+                        Le das a una mascota la oportunidad de sentirse segura,
+                        acompañada y protegida dentro de una familia.
+                    </p>
+
+                </article>
+
+
+                <article class="adoption-benefit">
+
+                    <div
+                        class="adoption-benefit__icon"
+                        aria-hidden="true"
+                    >
+                        <i class="bi bi-heart"></i>
+                    </div>
+
+                    <h3 class="adoption-benefit__title">
+                        Recibes amor
+                    </h3>
+
+                    <p class="adoption-benefit__text">
+                        Los animales adoptados desarrollan vínculos profundos
+                        y enriquecen la vida cotidiana de sus cuidadores.
+                    </p>
+
+                </article>
+
+
+                <article class="adoption-benefit">
+
+                    <div
+                        class="adoption-benefit__icon"
+                        aria-hidden="true"
+                    >
+                        <i class="bi bi-people"></i>
+                    </div>
+
+                    <h3 class="adoption-benefit__title">
+                        Ayudas a la comunidad
+                    </h3>
+
+                    <p class="adoption-benefit__text">
+                        Una adopción responsable libera espacio para que otros
+                        animales también puedan recibir atención y ayuda.
+                    </p>
+
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Mascotas disponibles -->
+    <section
+        class="available-pets section"
+        id="mascotas"
+    >
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-heading__eyebrow">
+                    Esperan conocerte
+                </p>
+
+                <h2 class="section-heading__title">
+                    Mascotas disponibles
+                </h2>
+
+                <div class="section-heading__line"></div>
+
+            </div>
+
+
+            <div class="available-pets__grid">
+
+                <!-- Mascota 1 -->
+                <article class="pet-card">
+
+                    <div class="pet-card__image-wrapper">
+                        <img
+                            src="../img/adopciones/mascota-01.webp"
+                            alt="Bruno, perro mestizo de color café"
+                            class="pet-card__image"
+                            loading="lazy"
+                        >
+
+                        <span class="pet-card__status">
+                            Disponible
+                        </span>
+                    </div>
+
+                    <div class="pet-card__content">
+
+                        <h3 class="pet-card__name">
+                            Bruno
+                        </h3>
+
+                        <dl class="pet-card__details">
+
+                            <div>
+                                <dt>Edad</dt>
+                                <dd>2 años</dd>
+                            </div>
+
+                            <div>
+                                <dt>Tamaño</dt>
+                                <dd>Mediano</dd>
+                            </div>
+
+                            <div>
+                                <dt>Personalidad</dt>
+                                <dd>Activo y cariñoso</dd>
+                            </div>
+
+                        </dl>
+
+                        <p class="pet-card__description">
+                            Disfruta los paseos, los juegos y la compañía
+                            de personas tranquilas y afectuosas.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--small"
+                        >
+                            Conóceme
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Mascota 2 -->
+                <article class="pet-card">
+
+                    <div class="pet-card__image-wrapper">
+                        <img
+                            src="../img/adopciones/mascota-02.webp"
+                            alt="Luna, gata gris de ojos verdes"
+                            class="pet-card__image"
+                            loading="lazy"
+                        >
+
+                        <span class="pet-card__status">
+                            Disponible
+                        </span>
+                    </div>
+
+                    <div class="pet-card__content">
+
+                        <h3 class="pet-card__name">
+                            Luna
+                        </h3>
+
+                        <dl class="pet-card__details">
+
+                            <div>
+                                <dt>Edad</dt>
+                                <dd>1 año</dd>
+                            </div>
+
+                            <div>
+                                <dt>Tamaño</dt>
+                                <dd>Pequeño</dd>
+                            </div>
+
+                            <div>
+                                <dt>Personalidad</dt>
+                                <dd>Curiosa y tranquila</dd>
+                            </div>
+
+                        </dl>
+
+                        <p class="pet-card__description">
+                            Le gustan los espacios cómodos, observar por la
+                            ventana y recibir cariño con tranquilidad.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--small"
+                        >
+                            Conóceme
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Mascota 3 -->
+                <article class="pet-card">
+
+                    <div class="pet-card__image-wrapper">
+                        <img
+                            src="../img/adopciones/mascota-03.webp"
+                            alt="Max, cachorro blanco de orejas grandes"
+                            class="pet-card__image"
+                            loading="lazy"
+                        >
+
+                        <span class="pet-card__status">
+                            Disponible
+                        </span>
+                    </div>
+
+                    <div class="pet-card__content">
+
+                        <h3 class="pet-card__name">
+                            Max
+                        </h3>
+
+                        <dl class="pet-card__details">
+
+                            <div>
+                                <dt>Edad</dt>
+                                <dd>8 meses</dd>
+                            </div>
+
+                            <div>
+                                <dt>Tamaño</dt>
+                                <dd>Mediano</dd>
+                            </div>
+
+                            <div>
+                                <dt>Personalidad</dt>
+                                <dd>Juguetón</dd>
+                            </div>
+
+                        </dl>
+
+                        <p class="pet-card__description">
+                            Es un cachorro sociable que necesita actividad,
+                            paciencia y una familia dispuesta a educarlo.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--small"
+                        >
+                            Conóceme
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Mascota 4 -->
+                <article class="pet-card">
+
+                    <div class="pet-card__image-wrapper">
+                        <img
+                            src="../img/adopciones/mascota-04.webp"
+                            alt="Mía, gata de pelo naranja"
+                            class="pet-card__image"
+                            loading="lazy"
+                        >
+
+                        <span class="pet-card__status">
+                            Disponible
+                        </span>
+                    </div>
+
+                    <div class="pet-card__content">
+
+                        <h3 class="pet-card__name">
+                            Mía
+                        </h3>
+
+                        <dl class="pet-card__details">
+
+                            <div>
+                                <dt>Edad</dt>
+                                <dd>3 años</dd>
+                            </div>
+
+                            <div>
+                                <dt>Tamaño</dt>
+                                <dd>Pequeño</dd>
+                            </div>
+
+                            <div>
+                                <dt>Personalidad</dt>
+                                <dd>Independiente</dd>
+                            </div>
+
+                        </dl>
+
+                        <p class="pet-card__description">
+                            Busca un hogar tranquilo donde pueda tener su
+                            espacio y acercarse a las personas a su propio ritmo.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--small"
+                        >
+                            Conóceme
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Mascota 5 -->
+                <article class="pet-card">
+
+                    <div class="pet-card__image-wrapper">
+                        <img
+                            src="../img/adopciones/mascota-05.webp"
+                            alt="Rocky, perro grande de color negro"
+                            class="pet-card__image"
+                            loading="lazy"
+                        >
+
+                        <span class="pet-card__status">
+                            Disponible
+                        </span>
+                    </div>
+
+                    <div class="pet-card__content">
+
+                        <h3 class="pet-card__name">
+                            Rocky
+                        </h3>
+
+                        <dl class="pet-card__details">
+
+                            <div>
+                                <dt>Edad</dt>
+                                <dd>4 años</dd>
+                            </div>
+
+                            <div>
+                                <dt>Tamaño</dt>
+                                <dd>Grande</dd>
+                            </div>
+
+                            <div>
+                                <dt>Personalidad</dt>
+                                <dd>Protector</dd>
+                            </div>
+
+                        </dl>
+
+                        <p class="pet-card__description">
+                            Es noble, obediente y disfruta los espacios amplios
+                            y los paseos acompañados.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--small"
+                        >
+                            Conóceme
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Mascota 6 -->
+                <article class="pet-card">
+
+                    <div class="pet-card__image-wrapper">
+                        <img
+                            src="../img/adopciones/mascota-06.webp"
+                            alt="Nina, gata blanca de ojos azules"
+                            class="pet-card__image"
+                            loading="lazy"
+                        >
+
+                        <span class="pet-card__status">
+                            Disponible
+                        </span>
+                    </div>
+
+                    <div class="pet-card__content">
+
+                        <h3 class="pet-card__name">
+                            Nina
+                        </h3>
+
+                        <dl class="pet-card__details">
+
+                            <div>
+                                <dt>Edad</dt>
+                                <dd>2 años</dd>
+                            </div>
+
+                            <div>
+                                <dt>Tamaño</dt>
+                                <dd>Pequeño</dd>
+                            </div>
+
+                            <div>
+                                <dt>Personalidad</dt>
+                                <dd>Muy afectuosa</dd>
+                            </div>
+
+                        </dl>
+
+                        <p class="pet-card__description">
+                            Le encanta descansar cerca de las personas y
+                            responde muy bien a los ambientes familiares.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--small"
+                        >
+                            Conóceme
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Proceso de adopción -->
+    <section
+        class="adoption-process section"
+        id="proceso"
+    >
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-heading__eyebrow">
+                    Un proceso consciente
+                </p>
+
+                <h2 class="section-heading__title">
+                    ¿Cómo adoptar?
+                </h2>
+
+                <div class="section-heading__line"></div>
+
+            </div>
+
+
+            <div class="adoption-process__grid">
+
+                <article class="process-step">
+
+                    <p
+                        class="process-step__number"
+                        aria-hidden="true"
+                    >
+                        01
+                    </p>
+
+                    <div
+                        class="process-step__icon"
+                        aria-hidden="true"
+                    >
+                        <i class="bi bi-search-heart"></i>
+                    </div>
+
+                    <h3 class="process-step__title">
+                        Conoce las mascotas
+                    </h3>
+
+                    <p class="process-step__text">
+                        Revisa sus características y elige aquellas que puedan
+                        adaptarse mejor a tu hogar y estilo de vida.
+                    </p>
+
+                </article>
+
+
+                <article class="process-step">
+
+                    <p
+                        class="process-step__number"
+                        aria-hidden="true"
+                    >
+                        02
+                    </p>
+
+                    <div
+                        class="process-step__icon"
+                        aria-hidden="true"
+                    >
+                        <i class="bi bi-file-earmark-text"></i>
+                    </div>
+
+                    <h3 class="process-step__title">
+                        Completa el formulario
+                    </h3>
+
+                    <p class="process-step__text">
+                        Cuéntanos sobre tu experiencia, disponibilidad,
+                        vivienda y expectativas frente a la adopción.
+                    </p>
+
+                </article>
+
+
+                <article class="process-step">
+
+                    <p
+                        class="process-step__number"
+                        aria-hidden="true"
+                    >
+                        03
+                    </p>
+
+                    <div
+                        class="process-step__icon"
+                        aria-hidden="true"
+                    >
+                        <i class="bi bi-chat-heart"></i>
+                    </div>
+
+                    <h3 class="process-step__title">
+                        Realiza una entrevista
+                    </h3>
+
+                    <p class="process-step__text">
+                        Conversaremos contigo para aclarar dudas y comprobar
+                        que la adopción sea segura para todos.
+                    </p>
+
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Banner final -->
+    <section class="adoption-banner">
+        <div class="container adoption-banner__container">
+
+            <div class="adoption-banner__content">
+
+                <p class="adoption-banner__eyebrow">
+                    Una decisión para toda la vida
+                </p>
+
+                <h2 class="adoption-banner__title">
+                    Adoptar cambia
+                    <strong>dos vidas</strong>
+                </h2>
+
+                <p class="adoption-banner__text">
+                    Prepárate para ofrecer tiempo, cuidado, paciencia,
+                    protección y mucho amor.
+                </p>
+
+                <a
+                    href="./contacto.html"
+                    class="button button--primary"
+                >
+                    Iniciar adopción
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+</main>
+
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="site-footer__top">
+
+                <div class="site-footer__brand">
+
+                    <img
+                        src="../img/logo/logo-kennel-love.webp"
+                        alt="Kennel Love"
+                        class="site-footer__logo"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Cuidado, respeto y amor para cada mascota.
+                    </p>
+
+                </div>
+
+
+                <div class="site-footer__newsletter">
+
+                    <h2 class="site-footer__title">
+                        Suscríbete
+                    </h2>
+
+                    <form
+                        class="newsletter-form"
+                        action="#"
+                        method="post"
+                    >
+                        <label
+                            for="newsletter-email"
+                            class="visually-hidden"
+                        >
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            name="email"
+                            placeholder="Tu correo electrónico"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            class="button button--primary"
+                        >
+                            Suscribirme
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <div class="site-footer__contact">
+
+                <a href="tel:+18006001010">
+                    <i
+                        class="bi bi-telephone"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span>+1 800 600 1010</span>
+                </a>
+
+
+                <address>
+                    <i
+                        class="bi bi-geo-alt"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span>Calle 27 Sur Nº 2-23, Bogotá</span>
+                </address>
+
+
+                <a href="mailto:info@kennellove.com">
+                    <i
+                        class="bi bi-envelope"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span>info@kennellove.com</span>
+                </a>
+
+            </div>
+
+
+            <nav
+                class="site-footer__navigation"
+                aria-label="Navegación secundaria"
+            >
+                <a href="../index.html">Home</a>
+                <a href="./nosotros.html">Nosotros</a>
+                <a href="./productos.html">Productos</a>
+                <a href="./adopciones.html">Adopciones</a>
+                <a href="./contacto.html">Contáctenos</a>
+            </nav>
+
+
+            <div class="site-footer__social">
+
+                <a
+                    href="#"
+                    aria-label="Instagram de Kennel Love"
+                >
+                    <i
+                        class="bi bi-instagram"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+                <a
+                    href="#"
+                    aria-label="Facebook de Kennel Love"
+                >
+                    <i
+                        class="bi bi-facebook"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+                <a
+                    href="#"
+                    aria-label="TikTok de Kennel Love"
+                >
+                    <i
+                        class="bi bi-tiktok"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+            </div>
+
+
+            <p class="site-footer__copyright">
+                © 2026 Kennel Love. Todos los derechos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JavaScript de Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+</body>
+
+</html>

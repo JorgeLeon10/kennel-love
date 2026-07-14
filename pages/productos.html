@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta name="description" content="Conoce los productos, servicios, consejos y atención personalizada que Kennel Love ofrece para el bienestar de tus mascotas.">
+    <meta name="keywords" content="productos para mascotas, servicios para mascotas, alimentos, accesorios, cuidado animal, Kennel Love">
+    
+    <title>Productos y servicios | Kennel Love</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    >
+
+    <!-- CSS compilado desde SASS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="site-header">
+        <nav
+            class="navbar navbar-expand-lg navbar-dark"
+            aria-label="Navegación principal"
+        >
+            <div class="container">
+
+                <a class="navbar-brand" href="../index.html">
+                    <img
+                        src="../img/logo/logo-kennel-love.webp"
+                        alt="Kennel Love, amor animal"
+                        class="site-header__logo"
+                    >
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Abrir menú de navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div
+                    class="collapse navbar-collapse justify-content-end"
+                    id="mainNavbar"
+                >
+                    <ul class="navbar-nav align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./nosotros.html">
+                                Nosotros
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./productos.html">
+                                Productos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="./adopciones.html"
+                            >
+                                Adopciones
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="./contacto.html"
+                            >
+                                Contáctenos
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+    <!-- Carrusel principal de Productos -->
+    <section
+        id="productsCarousel"
+        class="carousel slide products-carousel"
+        data-bs-ride="carousel"
+        data-bs-interval="5000"
+        data-bs-pause="hover"
+        aria-label="Productos y servicios de Kennel Love"
+    >
+        <div class="carousel-indicators">
+
+            <button
+                type="button"
+                data-bs-target="#productsCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Mostrar diapositiva 1"
+            ></button>
+
+            <button
+                type="button"
+                data-bs-target="#productsCarousel"
+                data-bs-slide-to="1"
+                aria-label="Mostrar diapositiva 2"
+            ></button>
+
+            <button
+                type="button"
+                data-bs-target="#productsCarousel"
+                data-bs-slide-to="2"
+                aria-label="Mostrar diapositiva 3"
+            ></button>
+
+        </div>
+
+
+        <div class="carousel-inner">
+
+            <!-- Diapositiva 1 -->
+            <article class="carousel-item active products-slide">
+
+                <img
+                    src="../img/productos/hero-productos.webp"
+                    class="products-slide__image"
+                    alt="Cachorro sentado mirando hacia la cámara"
+                    fetchpriority="high"
+                >
+
+                <div
+                    class="products-slide__overlay"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="container products-slide__container">
+                    <div class="products-slide__content">
+
+                        <p class="products-slide__eyebrow">
+                            Cuidado especializado
+                        </p>
+
+                        <h1 class="products-slide__title">
+                            El <span>mejor</span> servicio
+                        </h1>
+
+                        <p class="products-slide__description">
+                            Encuentra productos, asesoría y servicios pensados
+                            para cubrir las necesidades de tus animales de
+                            compañía en cada etapa de su vida.
+                        </p>
+
+                        <a
+                            href="#servicios"
+                            class="button button--primary"
+                        >
+                            Ver servicios
+                        </a>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- Diapositiva 2 -->
+            <article class="carousel-item products-slide">
+
+                <img
+                    src="../img/productos/hero-productos-2.webp"
+                    class="products-slide__image"
+                    alt="Perro recibiendo cuidado profesional"
+                    loading="lazy"
+                >
+
+                <div
+                    class="products-slide__overlay"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="container products-slide__container">
+                    <div class="products-slide__content">
+
+                        <p class="products-slide__eyebrow">
+                            Bienestar diario
+                        </p>
+
+                        <h2 class="products-slide__title">
+                            Todo lo que necesitan para estar <span>felices</span>
+                        </h2>
+
+                        <p class="products-slide__description">
+                            Seleccionamos opciones seguras y funcionales para
+                            la alimentación, higiene, descanso y entretenimiento.
+                        </p>
+
+                        <a
+                            href="#pacientes"
+                            class="button button--primary"
+                        >
+                            Conocer más
+                        </a>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- Diapositiva 3 -->
+            <article class="carousel-item products-slide">
+
+                <img
+                    src="../img/productos/hero-productos-3.webp"
+                    class="products-slide__image"
+                    alt="Mascota acompañada por una persona"
+                    loading="lazy"
+                >
+
+                <div
+                    class="products-slide__overlay"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="container products-slide__container">
+                    <div class="products-slide__content">
+
+                        <p class="products-slide__eyebrow">
+                            Atención personalizada
+                        </p>
+
+                        <h2 class="products-slide__title">
+                            Te acompañamos en cada <span>decisión</span>
+                        </h2>
+
+                        <p class="products-slide__description">
+                            Nuestro equipo te orienta para elegir alternativas
+                            adecuadas según la edad, tamaño y estilo de vida
+                            de tu mascota.
+                        </p>
+
+                        <a
+                            href="./contacto.html"
+                            class="button button--primary"
+                        >
+                            Contáctanos
+                        </a>
+
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- Servicios -->
+    <section
+        class="services section"
+        id="servicios"
+    >
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-heading__eyebrow">
+                    Soluciones para cada necesidad
+                </p>
+
+                <h2 class="section-heading__title">
+                    Nuestros servicios
+                </h2>
+
+                <div class="section-heading__line"></div>
+
+            </div>
+
+
+            <div class="services__grid">
+
+                <!-- Servicios -->
+                <article class="service-card">
+
+                    <div class="service-card__heading">
+                        <i
+                            class="bi bi-heart-pulse"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3 class="service-card__title">
+                            Servicios
+                        </h3>
+                    </div>
+
+                    <ul class="service-card__list">
+                        <li>Orientación sobre alimentación.</li>
+                        <li>Rutinas de higiene y cuidado.</li>
+                        <li>Selección de accesorios seguros.</li>
+                        <li>Bienestar físico y emocional.</li>
+                        <li>Apoyo para nuevos cuidadores.</li>
+                    </ul>
+
+                    <a
+                        href="./contacto.html"
+                        class="button button--small"
+                    >
+                        Leer más
+                    </a>
+
+                </article>
+
+
+                <!-- Consejos -->
+                <article class="service-card">
+
+                    <div class="service-card__heading">
+                        <i
+                            class="bi bi-lightbulb"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3 class="service-card__title">
+                            Consejos
+                        </h3>
+                    </div>
+
+                    <p class="service-card__text">
+                        Cada mascota tiene necesidades diferentes. Te ayudamos
+                        a reconocer señales importantes, mejorar sus rutinas y
+                        crear espacios adecuados para su descanso, juego y
+                        alimentación.
+                    </p>
+
+                    <a
+                        href="./nosotros.html"
+                        class="button button--small"
+                    >
+                        Leer más
+                    </a>
+
+                </article>
+
+
+                <!-- Personal -->
+                <article class="service-card">
+
+                    <div class="service-card__heading">
+                        <i
+                            class="bi bi-people"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3 class="service-card__title">
+                            Personal
+                        </h3>
+                    </div>
+
+                    <ul class="service-card__list">
+                        <li>Atención cercana y respetuosa.</li>
+                        <li>Orientación personalizada.</li>
+                        <li>Experiencia en bienestar animal.</li>
+                        <li>Seguimiento de recomendaciones.</li>
+                        <li>Comunicación clara con las familias.</li>
+                    </ul>
+
+                    <a
+                        href="./contacto.html"
+                        class="button button--small"
+                    >
+                        Leer más
+                    </a>
+
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonio -->
+    <section class="client-testimonial">
+
+        <div class="section-heading">
+
+            <p class="section-heading__eyebrow">
+                Experiencias reales
+            </p>
+
+            <h2 class="section-heading__title">
+                Nuestros clientes
+            </h2>
+
+            <div class="section-heading__line"></div>
+
+        </div>
+
+
+        <div class="container client-testimonial__container">
+
+            <div class="client-testimonial__image-wrapper">
+
+                <img
+                    src="../img/productos/cliente.webp"
+                    alt="Persona sonriente acompañada por sus perros"
+                    class="client-testimonial__image"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <blockquote class="client-testimonial__quote">
+
+                <p>
+                    “En Kennel Love encontramos orientación clara y un trato
+                    muy cercano. Ahora comprendemos mucho mejor las necesidades
+                    de nuestras mascotas.”
+                </p>
+
+                <footer>
+                    Alejandra Cárdenas
+                </footer>
+
+            </blockquote>
+
+        </div>
+    </section>
+
+
+    <!-- Galería de pacientes -->
+    <section
+        class="patients section"
+        id="pacientes"
+    >
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-heading__eyebrow">
+                    Ellos son nuestra inspiración
+                </p>
+
+                <h2 class="section-heading__title">
+                    Nuestros pacientes
+                </h2>
+
+                <div class="section-heading__line"></div>
+
+            </div>
+
+
+            <div class="patients__gallery">
+
+                <figure class="patient-card">
+                    <img
+                        src="../img/productos/paciente-01.webp"
+                        alt="Perro negro sonriente"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Bruno
+                    </figcaption>
+                </figure>
+
+
+                <figure class="patient-card">
+                    <img
+                        src="../img/productos/paciente-02.webp"
+                        alt="Gato gris mirando hacia la cámara"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Luna
+                    </figcaption>
+                </figure>
+
+
+                <figure class="patient-card">
+                    <img
+                        src="../img/productos/paciente-03.webp"
+                        alt="Cachorro blanco al aire libre"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Nube
+                    </figcaption>
+                </figure>
+
+
+                <figure class="patient-card">
+                    <img
+                        src="../img/productos/paciente-04.webp"
+                        alt="Cachorro acostado sobre el suelo"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Max
+                    </figcaption>
+                </figure>
+
+
+                <figure class="patient-card">
+                    <img
+                        src="../img/productos/paciente-05.webp"
+                        alt="Perro pug descansando"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Milo
+                    </figcaption>
+                </figure>
+
+
+                <figure class="patient-card">
+                    <img
+                        src="../img/productos/paciente-06.webp"
+                        alt="Gato descansando boca arriba"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Simón
+                    </figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="site-footer__top">
+
+                <div class="site-footer__brand">
+
+                    <img
+                        src="../img/logo/logo-kennel-love.webp"
+                        alt="Kennel Love"
+                        class="site-footer__logo"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Cuidado, respeto y amor para cada mascota.
+                    </p>
+
+                </div>
+
+
+                <div class="site-footer__newsletter">
+
+                    <h2 class="site-footer__title">
+                        Suscríbete
+                    </h2>
+
+                    <form
+                        class="newsletter-form"
+                        action="#"
+                        method="post"
+                    >
+                        <label
+                            for="newsletter-email"
+                            class="visually-hidden"
+                        >
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            name="email"
+                            placeholder="Tu correo electrónico"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            class="button button--primary"
+                        >
+                            Suscribirme
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <div class="site-footer__contact">
+
+                <a href="tel:+18006001010">
+                    <i
+                        class="bi bi-telephone"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span>+1 800 600 1010</span>
+                </a>
+
+
+                <address>
+                    <i
+                        class="bi bi-geo-alt"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span>Calle 27 Sur Nº 2-23, Bogotá</span>
+                </address>
+
+
+                <a href="mailto:info@kennellove.com">
+                    <i
+                        class="bi bi-envelope"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span>info@kennellove.com</span>
+                </a>
+
+            </div>
+
+
+            <nav
+                class="site-footer__navigation"
+                aria-label="Navegación secundaria"
+            >
+                <a href="../index.html">Home</a>
+                <a href="./nosotros.html">Nosotros</a>
+                <a href="./productos.html">Productos</a>
+                <a href="./adopciones.html">Adopciones</a>
+                <a href="./contacto.html">Contáctenos</a>
+            </nav>
+
+
+            <div class="site-footer__social">
+
+                <a
+                    href="#"
+                    aria-label="Instagram de Kennel Love"
+                >
+                    <i
+                        class="bi bi-instagram"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+                <a
+                    href="#"
+                    aria-label="Facebook de Kennel Love"
+                >
+                    <i
+                        class="bi bi-facebook"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+                <a
+                    href="#"
+                    aria-label="TikTok de Kennel Love"
+                >
+                    <i
+                        class="bi bi-tiktok"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+            </div>
+
+
+            <p class="site-footer__copyright">
+                © 2026 Kennel Love. Todos los derechos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JavaScript de Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+</body>
+
+</html>
